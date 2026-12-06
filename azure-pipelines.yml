@@ -20,6 +20,12 @@ steps:
 
   - task: NuGetToolInstaller@1
 
+  - task: UseDotNet@2
+    inputs:
+      packageType: "sdk"
+      version: "11.x"
+    displayName: Install .NET 11 SDK
+
   - task: DotNetCoreCLI@2
     inputs:
       command: "restore"
